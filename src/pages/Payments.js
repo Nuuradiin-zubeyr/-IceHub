@@ -9,10 +9,7 @@ import {
   Edit, 
   Trash2, 
   DollarSign,
-  CreditCard,
-  Calendar,
-  FileText,
-  Download
+  CreditCard
 } from 'lucide-react';
 import toast from 'react-hot-toast';
 
@@ -22,15 +19,15 @@ const Payments = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [statusFilter, setStatusFilter] = useState('');
   const [paymentMethodFilter, setPaymentMethodFilter] = useState('');
-  const [currentPage, setCurrentPage] = useState(1);
-  const [totalPages, setTotalPages] = useState(1);
-  const [showAddModal, setShowAddModal] = useState(false);
-  const [selectedPayment, setSelectedPayment] = useState(null);
-  const [showViewModal, setShowViewModal] = useState(false);
+  const [currentPage] = useState(1);
+  const [totalPages] = useState(1);
+  const [showAddModal] = useState(false);
+  const [selectedPayment] = useState(null);
+  const [showViewModal] = useState(false);
 
   useEffect(() => {
     fetchPayments();
-  }, [currentPage, statusFilter, paymentMethodFilter]);
+  }, [currentPage, statusFilter, paymentMethodFilter, fetchPayments]);
 
   const fetchPayments = async () => {
     try {

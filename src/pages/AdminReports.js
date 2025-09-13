@@ -1,17 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import { reportsAPI, adminAPI } from '../utils/api';
-import { formatCurrency, formatDate } from '../utils/helpers';
+import { formatCurrency } from '../utils/helpers';
 import { 
   Download,
-  Calendar,
   BarChart3,
   TrendingUp,
   Users,
   Package,
-  DollarSign,
   FileText
 } from 'lucide-react';
-import { Line, Bar, Doughnut } from 'react-chartjs-2';
+import { Line } from 'react-chartjs-2';
 import {
   Chart as ChartJS,
   CategoryScale,
@@ -54,7 +52,7 @@ const AdminReports = () => {
 
   useEffect(() => {
     fetchAllReports();
-  }, []);
+  }, [fetchAllReports]);
 
   const fetchAllReports = async () => {
     try {

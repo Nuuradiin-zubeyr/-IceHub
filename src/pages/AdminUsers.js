@@ -5,12 +5,10 @@ import {
   Search, 
   Filter, 
   Eye, 
-  Edit, 
   Trash2, 
   User,
   Mail,
   Phone,
-  Calendar,
   Shield,
   UserCheck,
   UserX
@@ -30,7 +28,7 @@ const AdminUsers = () => {
 
   useEffect(() => {
     fetchUsers();
-  }, [currentPage, roleFilter, statusFilter]);
+  }, [currentPage, roleFilter, statusFilter, fetchUsers]);
 
   const fetchUsers = async () => {
     try {

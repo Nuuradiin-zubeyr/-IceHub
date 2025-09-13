@@ -35,7 +35,7 @@ const Pricing = () => {
 
   useEffect(() => {
     calculateCost();
-  }, [calculatorData, additionalServices]);
+  }, [calculatorData, additionalServices, calculateCost]);
 
   const handleCalculatorChange = (field, value) => {
     setCalculatorData(prev => ({

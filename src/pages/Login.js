@@ -147,9 +147,9 @@ const Login = () => {
               </div>
 
               <div className="text-sm">
-                <a href="#" className="font-medium text-navy-600 hover:text-navy-500">
+                <button type="button" className="font-medium text-navy-600 hover:text-navy-500">
                   Forgot your password?
-                </a>
+                </button>
               </div>
             </div>
 

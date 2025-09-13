@@ -9,12 +9,8 @@ import {
   Edit, 
   Trash2, 
   Package,
-  Calendar,
-  Thermometer,
   Scale,
-  DollarSign,
-  Upload,
-  FileText
+  DollarSign
 } from 'lucide-react';
 import toast from 'react-hot-toast';
 
@@ -32,7 +28,7 @@ const Inventory = () => {
 
   useEffect(() => {
     fetchInventory();
-  }, [currentPage, statusFilter, productTypeFilter]);
+  }, [currentPage, statusFilter, productTypeFilter, fetchInventory]);
 
   const fetchInventory = async () => {
     try {

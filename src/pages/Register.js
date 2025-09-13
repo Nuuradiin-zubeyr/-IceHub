@@ -56,7 +56,7 @@ const Register = () => {
 
     if (!formData.phone.trim()) {
       newErrors.phone = 'Phone number is required';
-    } else if (!/^[\+]?[1-9][\d]{0,15}$/.test(formData.phone.replace(/\s/g, ''))) {
+    } else if (!/^[+]?[1-9][\d]{0,15}$/.test(formData.phone.replace(/\s/g, ''))) {
       newErrors.phone = 'Phone number is invalid';
     }
 
@@ -310,13 +310,13 @@ const Register = () => {
               />
               <label htmlFor="agree-terms" className="ml-2 block text-sm text-gray-900">
                 I agree to the{' '}
-                <a href="#" className="text-navy-600 hover:text-navy-500">
+                <button type="button" className="text-navy-600 hover:text-navy-500">
                   Terms of Service
-                </a>{' '}
+                </button>{' '}
                 and{' '}
-                <a href="#" className="text-navy-600 hover:text-navy-500">
+                <button type="button" className="text-navy-600 hover:text-navy-500">
                   Privacy Policy
-                </a>
+                </button>
               </label>
             </div>
 

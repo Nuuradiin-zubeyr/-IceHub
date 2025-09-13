@@ -5,13 +5,10 @@ import { formatCurrency, formatDate, getStatusClass } from '../utils/helpers';
 import { 
   Package, 
   DollarSign, 
-  TrendingUp, 
   Clock, 
   AlertCircle,
   Plus,
   Eye,
-  Calendar,
-  Thermometer,
   Scale
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
